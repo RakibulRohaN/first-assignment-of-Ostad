@@ -1,0 +1,225 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: rgb(240, 240, 240);
+    height: 100vh;
+    width: 100%;
+}
+
+
+/* here star header section */
+.header-section{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 550px;
+}
+/* nav bar section */
+.navbar-section{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 65px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+.logo{
+    font-size: 23px;
+    font-family: monospace;
+    margin: 0 0 0 60px;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+}
+.nav-bar {
+  margin: 0 200px 50px;
+} 
+.nav-bar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+  padding: 0;
+  margin: 0;
+}
+.nav-bar ul li a.active {
+      color: #da9a51;
+      font-weight: 700;
+ }
+.nav-bar ul li {
+  position: relative;
+  cursor: pointer;
+}
+
+.nav-bar ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  padding-bottom: 5px;
+  display: inline-block;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-bar ul li a:hover {
+  color:#da9a51;
+  transform: scale(1.1);
+}
+
+.nav-bar ul li a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #414141;
+  transition: width 0.3s ease;
+}
+
+.nav-bar ul li a:hover::after {
+  width: 100%;
+}
+
+
+.about-and-name-img{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: 100px;
+}
+.about-and-name{
+    width: 400px;
+}
+.about-and-name h1{
+  color: rgb(0, 0, 0);
+}
+.about-and-name h1 span{
+  margin-top: 30px;
+  color: rgb(230, 132, 20);
+}
+.about-and-name p{
+  margin-top: 30px;
+  color: rgb(50, 50, 50);
+  width: 90%;
+  font-size: 20px;
+}
+.about-and-name p span{
+  margin-top: 30px;
+  color: #e68414;
+  width: 90%;
+  font-size: 20px;
+}
+
+.about-and-name-img img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  border: 3px solid #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-and-name-img img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  cursor: pointer;
+}
+
+.header-section ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin-top: 50px;
+}
+.header-section li i{
+    font-size: 35px;
+    color: rgb(91, 91, 91);
+    transition: transform 0.5s ease
+}
+.header-section li #blue:hover{
+    color: rgb(12, 88, 196);
+    transform: scale(1.1);
+}
+.header-section li #white:hover{
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+} 
+
+
+
+
+
+
+
+
+/* section start (about me)*/
+.about-me {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+  height: 500px;
+}
+.about-me h1{
+    text-align: center;
+    color:#e68414 ;
+    margin-top: 50px;
+}
+.about-me h2{
+    color: #e68414;
+    margin-top: 50px;
+    font-size: 30px;
+}
+.about-me-text{
+    width: 80%;
+    margin-left: 40px;
+}
+.about-me-text p{
+    font-size: 20px;
+    color: #414141;
+}
+        
+/* section start (skills of mine)*/
+
+.skills{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 500px;
+    width: 100%;
+      border: 1px solid #ccc;
+}
+.skills h1{
+    color: #e68414;
+    margin-top: 40px;
+    font-size: 40px;
+}
+.skills p{
+    color: #da9a51;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.skills ul{
+    margin-top: 20px;
+    font-size: 20px;
+    color: #414141;
+    width: 400px;
+}
+
+/* footer start */
+footer{
+    text-align: center;
+    height: 50px;
+    margin-top: 25px;
+    margin: 1px solid black;
+    color:#da9a51;
+    font-size: 20px;
+}
